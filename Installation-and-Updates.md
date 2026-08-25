@@ -9,7 +9,7 @@
 
 ## Install
 
-1. Download `BiblioSleuth AI.zip` from the [latest release](https://github.com/terrytrent/calibre-bibliosleuth-ai/releases/latest).
+1. Download `BiblioSleuth-AI.zip` from the [latest release](https://github.com/terrytrent/calibre-bibliosleuth-ai/releases/latest).
 2. In calibre, open **Preferences → Plugins → Load plugin from file**.
 3. Select the ZIP and accept calibre's third-party plugin warning.
 4. Restart calibre when prompted.
